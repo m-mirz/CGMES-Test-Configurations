@@ -1,0 +1,22 @@
+Rule	Group	Type	Model	Class	Recurrence	Description
+		Warning	20171002T0930Z_ENTSO-E_EQ_BD_2	Substation	1/1	The Substation doesn't contain any child instances (or is not referenced by other instances).
+C:600:EQ:Substation:count	600-2	Warning	20171002T0930Z_ENTSO-E_EQ_BD_2	Substation	1/1	The number of Substations shall be less than the number of VoltageLevels.
+		Warning	20210401T1730Z_1D_BE_EQ_1		N/A	No TapChangerControls are found. None of the PowerTransformers are used for voltage regulation.
+		Warning	20210401T1730Z_1D_BE_EQ_1	GeographicalRegion	1/1	None of the PowerTransformers in the GeographicalRegion are used for voltage regulation.
+		Warning	20210401T1730Z_1D_BE_EQ_1	ACLineSegment	2/9	No Locations are associated with ACLineSegment.
+		Warning	20210401T1730Z_1D_BE_EQ_1	DCLineSegment	1/1	No Locations are associated with DCLineSegment.
+C:600:ALL:NA:EQBD2	600-1	Warning	20210401T1730Z_1D_BE_EQ_1	BaseVoltage	4/4	The BaseVoltage is not defined in Boundary EQ.
+		Warning	20210401T1730Z_1D_NL_EQ_1		N/A	No TapChangerControls are found. None of the PowerTransformers are used for voltage regulation.
+		Warning	20210401T1730Z_1D_NL_EQ_1	GeographicalRegion	1/1	None of the PowerTransformers in the GeographicalRegion are used for voltage regulation.
+		Warning	20210401T1730Z_1D_NL_EQ_1	BaseVoltage	1/2	The BaseVoltages have the same BaseVoltage.nominalVoltage value.
+		Warning	20210401T1730Z_1D_NL_EQ_1	ACLineSegment	1/5	No Locations are associated with ACLineSegment.
+C:600:ALL:NA:EQBD2	600-1	Warning	20210401T1730Z_1D_NL_EQ_1	BaseVoltage	2/2	The BaseVoltage is not defined in Boundary EQ.
+C:600:ALL:NA:PROF11	600-1	Warning	20210401T1730Z_1D_HVDC_EQ_1		N/A	Undeclared or unrecognized classes/properties are detected. Check 'Undeclared' incidents for details.
+		Warning	20210401T1730Z_1D_HVDC_EQ_1		N/A	No RegulatingControls are found. None of the RegulatingCondEqs (i.e. SynchronousMachine, ShuntCompensator, StaticVarCompensator) are used for voltage regulation.
+		Warning	20210401T1730Z_1D_HVDC_EQ_1	Substation	1/1	The Substation doesn't contain any child instances (or is not referenced by other instances).
+		Warning	20210401T1730Z_1D_HVDC_EQ_1	BaseVoltage	1/1	The BaseVoltages have the same BaseVoltage.nominalVoltage value.
+		Warning	20210401T1730Z_1D_HVDC_EQ_1	ACLineSegment	2/2	No Locations are associated with ACLineSegment.
+		Warning	20210401T1730Z_1D_HVDC_EQ_1	DCLineSegment	1/1	No Locations are associated with DCLineSegment.
+		Warning	20210401T1730Z_1D_HVDC_EQ_1	ShuntCompensator	N/A	No ShuntCompensator objects (i.e. LinearShuntCompensator, NonlinearShuntCompensator) are found, expecting at least 1.
+C:600:EQ:Substation:count	600-2	Warning	20210401T1730Z_1D_HVDC_EQ_1	Substation	1/1	The number of Substations shall be less than the number of VoltageLevels.
+C:600:ALL:NA:EQBD2	600-1	Warning	20210401T1730Z_1D_HVDC_EQ_1	BaseVoltage	1/1	The BaseVoltage is not defined in Boundary EQ.

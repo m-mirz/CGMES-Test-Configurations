@@ -1,0 +1,15 @@
+Inputs	Variable	Value	Unit	Column1	Outputs	Variable	Value	Unit
+Load	Pi	-332.00	MW	Follows generation convension	Branch	δ	0.3184	rad
+Load	Qi	-78.00	MVAR	Follows generation convension	Branch	Y	0.0746	1/Ω
+Branches (same for ACLineSegment and PST)	R	4.1956	Ω		Calculation	A	0.0223	
+Branches (same for ACLineSegment and PST)	X	12.7300	Ω		Calculation	B	-3461.6000	
+Branch (PST)	ρj2	0.997829	Ø		Calculation	C	116308.00	
+Branch (PST)	αj2	-3.776050	°		Calculation	D	-0.0660	
+Generator	Uj	397.10	kV		Calculation	E	2.0000	
+Generator	θj	0.00	°		Load	Ui	394.26	kV
+					Load	θi	1.18	°
+								
+								
+								
+								
+"Note: This equations apply to the section 4.1 ""One generation, one load, two similar branches"" in the document"								

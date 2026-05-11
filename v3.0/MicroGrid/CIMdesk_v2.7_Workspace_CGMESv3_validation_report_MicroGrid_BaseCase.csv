@@ -1,0 +1,7 @@
+Rule	Group	Type	Model	Class	Recurrence	Description
+		Warning	20171002T0930Z_ENTSO-E_EQ_BD_2		N/A	No TapChangerControls are found. None of the PowerTransformers are used for voltage regulation.
+		Warning	20171002T0930Z_ENTSO-E_EQ_BD_2	Substation	1/1	The Substation doesn't contain any child instances (or is not referenced by other instances).
+		Warning	20210325T1530Z_1D_BE_EQ_001		N/A	No TapChangerControls are found. None of the PowerTransformers are used for voltage regulation.
+C:600:ALL:NA:EQBD2	600-1	Warning	20210325T1530Z_1D_BE_EQ_001	BaseVoltage	3/3	The BaseVoltage is not defined in Boundary EQ.
+		Warning	20210325T1530Z_1D_NL_EQ_001		N/A	No TapChangerControls are found. None of the PowerTransformers are used for voltage regulation.
+C:600:ALL:NA:EQBD2	600-1	Warning	20210325T1530Z_1D_NL_EQ_001	BaseVoltage	1/1	The BaseVoltage is not defined in Boundary EQ.
